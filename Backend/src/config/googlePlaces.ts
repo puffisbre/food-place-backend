@@ -11,7 +11,6 @@ const FIELD_MASK = [
   "places.rating",
   "places.userRatingCount",
   "places.websiteUri",
-  "places.photos",
 ].join(",");
 
 type NearbyRestaurantsParams = {
